@@ -8,21 +8,24 @@ const Navbar = ({ onLogout }) => {
   return (
     <header className="navbar">
       <div className="nav-brand">
-        <span className="nav-brand-main">FitAI Trainer</span>
-        <span className="nav-brand-sub">AI Fitness &amp; Nutrition Coach</span>
+        <div className="nav-brand-icon">{"\u26A1"}</div>
+        <div className="nav-brand-text">
+          <span className="nav-brand-main">FitAI Trainer</span>
+          <span className="nav-brand-sub">AI-Powered Coach</span>
+        </div>
       </div>
       <nav className="nav-links">
         <NavLink to="/dashboard" className={linkClass}>
-          Dashboard
+          {"\uD83E\uDD16"} Coach
         </NavLink>
         <NavLink to="/workout" className={linkClass}>
-          Workout
+          {"\uD83C\uDFAE"} Workouts
         </NavLink>
         <NavLink to="/diet" className={linkClass}>
-          Diet
+          {"\uD83C\uDF4E"} Diet
         </NavLink>
         <NavLink to="/progress" className={linkClass}>
-          Progress
+          {"\uD83D\uDDFA\uFE0F"} Journey
         </NavLink>
       </nav>
       <div className="nav-spacer" />
