@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Routes, Route, Navigate } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";
+import SmartNotifications from "./components/SmartNotifications.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
 import Workout from "./pages/Workout.jsx";
 import Diet from "./pages/Diet.jsx";
@@ -29,6 +30,7 @@ const App = () => {
   const AuthedLayout = ({ children }) => (
     <>
       <Navbar onLogout={handleLogout} />
+      <SmartNotifications />
       <main className="app-main fade-in">{children}</main>
     </>
   );
